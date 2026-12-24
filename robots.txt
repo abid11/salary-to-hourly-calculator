@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://salary-to-hourly-calculator.vercel.app/sitemap.xml
+Sitemap: https://salary-to-hourly-calculator-orpin.vercel.app/sitemap.xml
